@@ -38,3 +38,5 @@ PDB$SEED → Default template PDB (always READ ONLY)
 
 <img width="946" height="222" alt="image" src="https://github.com/user-attachments/assets/f86fd04f-9da2-4983-8b29-afbdf241bd60" />
 
+# listener configuration in CDB and PDB
+
