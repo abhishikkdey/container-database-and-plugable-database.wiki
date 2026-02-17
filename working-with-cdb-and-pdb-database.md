@@ -20,4 +20,15 @@ PDB$SEED → Default template PDB (always READ ONLY)
 
 <img width="741" height="173" alt="image" src="https://github.com/user-attachments/assets/927cc2a5-7ccd-4b26-9cce-75bb81453781" />
 
+# To get ack to the container
+
+'alter session set container=cdb$root;'
+
+
+<img width="431" height="85" alt="image" src="https://github.com/user-attachments/assets/425486cd-d5ff-44dc-9d66-9be7f8435e69" />
+
+'show parameter spfile;'
+
+
+<img width="728" height="130" alt="image" src="https://github.com/user-attachments/assets/68a5d717-5565-40f0-8f45-81526181c97d" />
 
