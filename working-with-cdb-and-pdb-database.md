@@ -33,3 +33,8 @@ PDB$SEED → Default template PDB (always READ ONLY)
 <img width="728" height="130" alt="image" src="https://github.com/user-attachments/assets/68a5d717-5565-40f0-8f45-81526181c97d" />
 
 <img width="419" height="160" alt="image" src="https://github.com/user-attachments/assets/6ee60201-dabb-42d2-8af9-1e2b606cea6a" />
+
+'select * from v$logfile;'
+
+<img width="946" height="222" alt="image" src="https://github.com/user-attachments/assets/f86fd04f-9da2-4983-8b29-afbdf241bd60" />
+
