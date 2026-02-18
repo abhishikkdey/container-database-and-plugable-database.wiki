@@ -68,6 +68,14 @@ PDB$SEED → Default template PDB (always READ ONLY)
 <img width="1350" height="231" alt="image" src="https://github.com/user-attachments/assets/8350782d-0ef0-4fd8-9565-621d22dc16e2" />
 <img width="1350" height="231" alt="image" src="https://github.com/user-attachments/assets/8350782d-0ef0-4fd8-9565-621d22dc16e2" />
 
+<img width="743" height="541" alt="image" src="https://github.com/user-attachments/assets/ee0a5552-4849-4228-988b-ab4b96070688" />
+
+
+#'conn sys/oracle@PDB01 as sysdba;'
+
+<img width="371" height="73" alt="image" src="https://github.com/user-attachments/assets/5073d216-4c6a-4161-ae95-70b720d29318" />
+
+
 
 
 
