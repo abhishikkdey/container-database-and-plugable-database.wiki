@@ -50,3 +50,8 @@ PDB$SEED → Default template PDB (always READ ONLY)
 
 # listener configuration in CDB and PDB
 
+"select name form v$controlfile;
+
+<img width="732" height="102" alt="image" src="https://github.com/user-attachments/assets/36f7aded-9a67-4867-84e1-8242394ad119" />
+
+
