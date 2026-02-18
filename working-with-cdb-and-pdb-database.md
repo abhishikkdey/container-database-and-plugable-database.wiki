@@ -4,9 +4,13 @@
 
 <img width="405" height="112" alt="image" src="https://github.com/user-attachments/assets/fd2ef637-a17a-44d5-b658-d562160c2b27" />
 
+(you are in container database)
+
 #Command to show pluggable database inside a container database
 
 <img width="584" height="130" alt="image" src="https://github.com/user-attachments/assets/16f8f0f2-2f43-47fc-a27f-ff352d2fad6b" />
+
+## note you are in container database
 
 PDB$SEED → Default template PDB (always READ ONLY)
 
@@ -15,6 +19,12 @@ PDB$SEED → Default template PDB (always READ ONLY)
 'alter session set container=PDB01;'
 
 <img width="417" height="92" alt="image" src="https://github.com/user-attachments/assets/c3f7c2c5-d7f5-4c25-ac4c-2aed2e5ccc37" />
+
+'show pdbs'
+
+<img width="593" height="132" alt="image" src="https://github.com/user-attachments/assets/71632f24-3f93-492f-b25d-756e28e47e8c" />
+
+## you are in pluggable database pdb01
 
 'select name from v$datafile;'
 
