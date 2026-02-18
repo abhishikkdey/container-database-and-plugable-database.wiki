@@ -75,6 +75,11 @@ PDB$SEED → Default template PDB (always READ ONLY)
 
 <img width="371" height="73" alt="image" src="https://github.com/user-attachments/assets/5073d216-4c6a-4161-ae95-70b720d29318" />
 
+# creating common user
+
+<img width="674" height="84" alt="image" src="https://github.com/user-attachments/assets/fe0f56e1-9ac1-4398-81c5-39556ce9b967" />
+
+
 
 
 
