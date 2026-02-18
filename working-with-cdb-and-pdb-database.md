@@ -10,7 +10,7 @@
 
 PDB$SEED → Default template PDB (always READ ONLY)
 
-# to go to a certain database
+# to go to a certain database (container database)
 
 'alter session set container=PDB01;'
 
