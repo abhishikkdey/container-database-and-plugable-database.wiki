@@ -63,6 +63,7 @@ PDB$SEED → Default template PDB (always READ ONLY)
 
 <img width="1358" height="284" alt="image" src="https://github.com/user-attachments/assets/dfe6f9a7-378a-4511-be14-b7ad400fa1de" />
 
+<img width="601" height="133" alt="image" src="https://github.com/user-attachments/assets/5a3b15ec-163f-4f29-accc-841445273793" />
 
 
 
